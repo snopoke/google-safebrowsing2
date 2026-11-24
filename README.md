@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is archived and not maintained
+
 # Google Safebrowsing API v2 for Scala and Java
 [![Build Status](https://travis-ci.org/snopoke/google-safebrowsing2.png)](https://travis-ci.org/snopoke/google-safebrowsing2)
 
